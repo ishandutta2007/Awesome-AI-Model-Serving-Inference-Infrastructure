@@ -186,6 +186,9 @@ Foundational CUDA/C++ kernels and disaggregated memory systems that power modern
 
 Smart reverse proxies and unified gateways providing fallbacks, load-balancing, rate-limiting, and cost observability across multiple inference backends.
 
+- **[ai-panel (`ai-dashboad/ai-panel`)](https://github.com/ai-dashboad/ai-panel)** [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+  *MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.*
+
 - **[LiteLLM Proxy (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** [![Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   *High-speed AI gateway to call 100+ LLM APIs using the OpenAI format with built-in load-balancing, spend tracking, key management, and automatic retries.*
 
